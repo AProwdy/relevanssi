@@ -1,3 +1,6 @@
+= 4.27.25 =
+* Accessibility fix: the search box now declares itself an ARIA combobox (role, aria-autocomplete, aria-controls) so aria-expanded and aria-activedescendant are valid. Fixes the Lighthouse "Elements must only use supported ARIA attributes" failure on the search input.
+
 = 4.27.24 =
 * Bug fix: WooCommerce products marked "noindex" in Rank Math SEO (e.g. $0 freebie/POS "Merch" items, bundled specials) are no longer skipped by Relevanssi's "Use Rank Math SEO noindex" indexing option. Products stay searchable on-site even when hidden from search engines; posts/pages keep respecting the noindex exclusion as before. New filter: `relevanssi_rankmath_noindex_exempt_post_types` (default `array( 'product' )`).
 
